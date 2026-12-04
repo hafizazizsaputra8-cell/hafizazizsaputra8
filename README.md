@@ -28,10 +28,12 @@
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=hafizazizsaputra8-cell&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hafizazizsaputra8-cell&layout=compact&theme=tokyonight&hide_border=true" />
+  <img src="https://streak-stats.demolab.com/?user=hafizazizsaputra8-cell&theme=tokyonight&hide_border=true" />
 </p>
 
+<p align="center">
+  <img src="https://ghchart.rshah.org/hafizazizsaputra8-cell" alt="Contribution graph" />
+</p>
 ## 📫 Kontak
 
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:email-lo@gmail.com)
