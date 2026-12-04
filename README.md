@@ -25,15 +25,7 @@
 |--------|-----------|-----------|
 | [Nama Proyek 1]( https://myportofolio-two-khaki.vercel.app/ ) |Website Portofolio | HTML,JS, CSS |
 
-## 📊 GitHub Stats
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=hafizazizsaputra8-cell&theme=tokyonight&hide_border=true" />
-</p>
-
-<p align="center">
-  <img src="https://ghchart.rshah.org/hafizazizsaputra8-cell" alt="Contribution graph" />
-</p>
 ## 📫 Kontak
 
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:email-lo@gmail.com)
