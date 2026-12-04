@@ -23,7 +23,7 @@
 
 | Proyek | Deskripsi | Teknologi |
 |--------|-----------|-----------|
-| [Nama Proyek 1]( https://myportofolio-two-khaki.vercel.app/ ) |Website Portofolio | HTML,JS, CSS |
+| [Website Portofolio]( https://myportofolio-two-khaki.vercel.app/ ) |Website Portofolio dengan animasi yang responsif | HTML,JS, CSS |
 
 
 ## 📫 Kontak
